@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnimeFlix</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#141414;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+z-index:1000;
+}
+
+.logo{
+font-size:2rem;
+font-weight:bold;
+color:#e50914;
+}
+
+.search{
+padding:10px;
+border:none;
+border-radius:5px;
+width:250px;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(to top, #141414, transparent),
+url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 80px;
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.1rem;
+margin-bottom:20px;
+line-height:1.5;
+}
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+margin-right:10px;
+}
+
+.play{
+background:white;
+color:black;
+}
+
+.info{
+background:rgba(109,109,110,.7);
+color:white;
+}
+
+.section{
+padding:30px 50px;
+}
+
+.section h2{
+margin-bottom:15px;
+}
+
+.row{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding-bottom:10px;
+}
+
+.row::-webkit-scrollbar{
+display:none;
+}
+
+.card{
+min-width:220px;
+height:320px;
+background:#222;
+border-radius:10px;
+overflow:hidden;
+transition:.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.08);
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+.hero{
+padding:20px;
+}
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.search{
+width:150px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ANIMEFLIX</div>
+<input class="search" placeholder="Search anime...">
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Welcome to AnimeFlix</h1>
+<p>
+Watch your favorite anime, discover legendary characters,
+and explore amazing stories from all genres.
+</p>
+
+<button class="btn play">▶ Play</button>
+<button class="btn info">More Info</button>
+</div>
+</section>
+
+<div class="section">
+<h2>Popular Anime</h2>
+<div class="row">
+<div class="card"><img src="https://picsum.photos/300/450?1"></div>
+<div class="card"><img src="https://picsum.photos/300/450?2"></div>
+<div class="card"><img src="https://picsum.photos/300/450?3"></div>
+<div class="card"><img src="https://picsum.photos/300/450?4"></div>
+<div class="card"><img src="https://picsum.photos/300/450?5"></div>
+</div>
+</div>
+
+<div class="section">
+<h2>Action Anime</h2>
+<div class="row">
+<div class="card"><img src="https://picsum.photos/300/450?6"></div>
+<div class="card"><img src="https://picsum.photos/300/450?7"></div>
+<div class="card"><img src="https://picsum.photos/300/450?8"></div>
+<div class="card"><img src="https://picsum.photos/300/450?9"></div>
+<div class="card"><img src="https://picsum.photos/300/450?10"></div>
+</div>
+</div>
+
+<div class="section">
+<h2>Trending Now</h2>
+<div class="row">
+<div class="card"><img src="https://picsum.photos/300/450?11"></div>
+<div class="card"><img src="https://picsum.photos/300/450?12"></div>
+<div class="card"><img src="https://picsum.photos/300/450?13"></div>
+<div class="card"><img src="https://picsum.photos/300/450?14"></div>
+<div class="card"><img src="https://picsum.photos/300/450?15"></div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 AnimeFlix | Created by Sakib Hasan</p>
+</footer>
+
+</body>
+</html>
